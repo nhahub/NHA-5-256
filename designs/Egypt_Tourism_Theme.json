@@ -1,0 +1,256 @@
+{
+  "name": "Egypt Tourism - Timeless Beauty",
+  "dataColors": [
+    "#C9A45C",
+    "#203047",
+    "#6F91A8",
+    "#D8B98A",
+    "#A9B7A8",
+    "#A66F4D",
+    "#8297A5",
+    "#E3D4BC",
+    "#52677A",
+    "#B88C55",
+    "#D5C3A5",
+    "#35465C"
+  ],
+  "good": "#6F8F78",
+  "neutral": "#C9A45C",
+  "bad": "#A65D50",
+  "maximum": "#203047",
+  "center": "#D8B98A",
+  "minimum": "#E9E1D4",
+  "null": "#D9D5CE",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Georgia",
+      "fontSize": 28,
+      "color": "#203047"
+    },
+    "title": {
+      "fontFace": "Georgia",
+      "fontSize": 14,
+      "color": "#203047"
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "fontSize": 12,
+      "color": "#203047"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#526174"
+    }
+  },
+  "background": "#F4EFE6",
+  "foreground": "#203047",
+  "tableAccent": "#C9A45C",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontFace": "Georgia",
+            "fontSize": 14,
+            "color": {
+              "solid": {
+                "color": "#203047"
+              }
+            },
+            "alignment": "center",
+            "fontStyle": "bold"
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FBF8F2"
+              }
+            },
+            "transparency": 8
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#E2D4BD"
+              }
+            },
+            "radius": 8
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": true,
+            "foreground": {
+              "solid": {
+                "color": "#203047"
+              }
+            },
+            "background": {
+              "solid": {
+                "color": "#F4EFE6"
+              }
+            },
+            "transparency": 5
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F4EFE6"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F4EFE6"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#526174"
+              }
+            },
+            "fontFace": "Segoe UI",
+            "fontSize": 11
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#526174"
+              }
+            },
+            "fontFace": "Segoe UI",
+            "fontSize": 10
+          }
+        ],
+        "wordWrap": [
+          {
+            "show": true
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [
+          {
+            "fontFace": "Georgia",
+            "fontSize": 11,
+            "fontColor": {
+              "solid": {
+                "color": "#203047"
+              }
+            }
+          }
+        ],
+        "items": [
+          {
+            "fontFace": "Segoe UI",
+            "fontSize": 10,
+            "fontColor": {
+              "solid": {
+                "color": "#526174"
+              }
+            }
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FBF8F2"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [
+          {
+            "fontFace": "Segoe UI Semibold",
+            "fontSize": 11,
+            "fontColor": {
+              "solid": {
+                "color": "#FBF8F2"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#203047"
+              }
+            }
+          }
+        ],
+        "values": [
+          {
+            "fontFace": "Segoe UI",
+            "fontSize": 10,
+            "fontColor": {
+              "solid": {
+                "color": "#35465C"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#FBF8F2"
+              }
+            }
+          }
+        ],
+        "grid": [
+          {
+            "gridVertical": true,
+            "gridHorizontal": true,
+            "outlineColor": {
+              "solid": {
+                "color": "#E2D4BD"
+              }
+            },
+            "gridVerticalColor": {
+              "solid": {
+                "color": "#E2D4BD"
+              }
+            },
+            "gridHorizontalColor": {
+              "solid": {
+                "color": "#E2D4BD"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
